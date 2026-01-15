@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Frequência</title>
+  <link rel="stylesheet" href="style.css" />
+  </head>
+<body>
+  <input class="theme-toggle-checkbox" type="checkbox" id="themeToggle" aria-label="Alternar tema" />
+
+  <div class="app">
+    
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-mark">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <div class="brand-title">SIDoc</div>
+            <div class="brand-subtitle">Serviço de Informação dos Docentes</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <div class="lang-switch">
+            <span class="active">PT</span>
+            <span class="divider">|</span>
+            <span>EN</span>
+          </div>
+          <label class="theme-switch-btn" for="themeToggle" title="Alternar Modo Escuro">
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </label>
+          <div class="avatar">
+            <img src="https://i.pravatar.cc/150?u=a042581f4e29026024d" alt="User Avatar" />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-main">
+      
+      <section class="card search-section" aria-label="Pesquisa de Disciplinas">
+        <div class="card-header">
+          <h3>Pesquisa de Disciplinas</h3>
+        </div>
+        <div class="search-form">
+          <div class="input-group">
+            <label>Ano Lectivo</label>
+            <div class="fake-select">2024/25</div>
+          </div>
+          <div class="input-group grow">
+            <label>Disciplina</label>
+            <input type="text" value="Design Hipermédia_CTeSP_TPSI [ S1 ]" readonly />
+          </div>
+          <button class="btn btn-primary">Pesquisar</button>
+        </div>
+      </section>
+
+      <div class="content-split">
+        
+        <section class="panel panel-calendar">
+          <div class="panel-toolbar">
+            <div class="toolbar-group">
+              <label class="chip-radio">
+                <input type="radio" name="turma" checked />
+                <span>Todas</span>
+              </label>
+              <label class="chip-radio">
+                <input type="radio" name="turma" />
+                <span>HAp</span>
+              </label>
+              <label class="chip-radio">
+                <input type="radio" name="turma" />
+                <span>Tp</span>
+              </label>
+            </div>
+            <div class="toolbar-group right">
+              <input type="text" placeholder="Pesquisar..." class="search-input-small" />
+            </div>
+          </div>
+
+          <div class="data-grid" role="grid">
+            <div class="grid-header">
+              <div class="col-check"><input type="checkbox" /></div>
+              <div class="col-id">Nº</div>
+              <div class="col-turma">Turma</div>
+              <div class="col-date">Data</div>
+              <div class="col-time">Hora</div>
+              <div class="col-room">Sala</div>
+              <div class="col-status">Estado</div>
+            </div>
+            
+            <div class="grid-row" tabindex="0">
+              <div class="col-check"><input type="checkbox" /></div>
+              <div class="col-id">1</div>
+              <div class="col-turma">HAp</div>
+              <div class="col-date">2024-09-23</div>
+              <div class="col-time">18:00 - 20:00</div>
+              <div class="col-room">Sala 31</div>
+              <div class="col-status"><span class="badge badge-neutral">NP</span></div>
+            </div>
+
+            <div class="grid-row" tabindex="0">
+              <div class="col-check"><input type="checkbox" /></div>
+              <div class="col-id">2</div>
+              <div class="col-turma">TP</div>
+              <div class="col-date">2024-09-24</div>
+              <div class="col-time">18:00 - 19:00</div>
+              <div class="col-room">Sala 31</div>
+              <div class="col-status"><span class="badge badge-success">L</span></div>
+            </div>
+
+            <div class="grid-row active-row" tabindex="0">
+              <div class="col-check"><input type="checkbox" checked /></div>
+              <div class="col-id">11</div>
+              <div class="col-turma">HAp</div>
+              <div class="col-date">2024-10-28</div>
+              <div class="col-time text-danger">18:00 - 20:00</div>
+              <div class="col-room text-danger">Sala 31</div>
+              <div class="col-status"><span class="badge badge-danger">NP</span></div>
+            </div>
+             
+             <div class="grid-row" tabindex="0">
+              <div class="col-check"><input type="checkbox" /></div>
+              <div class="col-id">12</div>
+              <div class="col-turma">HAp</div>
+              <div class="col-date">2024-11-04</div>
+              <div class="col-time">19:00 - 20:00</div>
+              <div class="col-room">Sala 31</div>
+              <div class="col-status"><span class="badge badge-neutral">NP</span></div>
+            </div>
+            <div class="grid-row" tabindex="0">
+                <div class="col-check"><input type="checkbox" /></div>
+                <div class="col-id">13</div>
+                <div class="col-turma">TP</div>
+                <div class="col-date">2024-11-05</div>
+                <div class="col-time">18:00 - 19:00</div>
+                <div class="col-room">Sala 31</div>
+                <div class="col-status"><span class="badge badge-neutral">NP</span></div>
+              </div>
+          </div>
+        </section>
+
+        <aside class="panel-sidebar">
+          <div class="card action-card">
+            <h4>Exportação</h4>
+            <div class="control-row">
+              <label class="chip-radio small">
+                <input type="radio" name="fmt" checked />
+                <span>PDF</span>
+              </label>
+              <label class="chip-radio small">
+                <input type="radio" name="fmt" />
+                <span>Excel</span>
+              </label>
+            </div>
+            <details class="modern-details">
+                <summary>Opções Avançadas</summary>
+                <div class="details-content">
+                    <label><input type="checkbox"> Incluir Sumário</label>
+                    <label><input type="checkbox"> Incluir Notas</label>
+                </div>
+            </details>
+            <button class="btn btn-outline full-width">Imprimir Seleção</button>
+          </div>
+
+          <div class="card summary-card">
+            <h4>Sumário (Observações)</h4>
+            <ul class="summary-list">
+              <li>Apresentação aos alunos</li>
+              <li>Métodos de avaliação</li>
+              <li>Introdução ao Design</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <section class="card detail-section">
+        <div class="card-header">
+            <h3>Detalhe da Aula (Edição)</h3>
+        </div>
+        
+        <div class="detail-info-grid">
+            <div class="input-group">
+                <label>Tipo</label>
+                <input type="text" value="HAp" readonly class="input-flat" />
+            </div>
+            <div class="input-group">
+                <label>Data</label>
+                <input type="text" value="Segunda-Feira, 2025-01-13" readonly class="input-flat" />
+            </div>
+            <div class="input-group">
+                <label>Início</label>
+                <input type="text" value="18:00" readonly class="input-flat" />
+            </div>
+            <div class="input-group">
+                <label>Fim</label>
+                <input type="text" value="20:30" readonly class="input-flat" />
+            </div>
+        </div>
+
+        <div class="topics-split">
+            <div class="topic-box">
+                <div class="topic-header">Programa da Disciplina</div>
+                <div class="topic-list">
+                    <label class="topic-item">
+                        <input type="checkbox">
+                        <span class="t-id">1.</span>
+                        <span class="t-text">Princípios de design hipermédia.</span>
+                    </label>
+                    <label class="topic-item">
+                        <input type="checkbox">
+                        <span class="t-id">2.</span>
+                        <span class="t-text">Desenvolvimento com linguagens.</span>
+                    </label>
+                    <label class="topic-item">
+                        <input type="checkbox">
+                        <span class="t-id">3.</span>
+                        <span class="t-text">Procedimentos de marcação.</span>
+                    </label>
+                    <label class="topic-item">
+                        <input type="checkbox">
+                        <span class="t-id">4.</span>
+                        <span class="t-text">Manipulação do DOM.</span>
+                    </label>
+                </div>
+                <button class="btn btn-sm btn-secondary mt-2">Inserir Tópico(s) >></button>
+            </div>
+
+            <div class="topic-box">
+                <div class="topic-header">Tópicos no Sumário</div>
+                <div class="topic-list empty-state">
+                    <span>Nenhum tópico selecionado</span>
+                </div>
+                <button class="btn btn-sm btn-danger-outline mt-2"><< Retirar Tópico(s)</button>
+            </div>
+        </div>
+
+        <div class="summary-text-area">
+            <label>Texto do Sumário</label>
+            <textarea readonly>Frequência. Aplicação de inquéritos aos alunos. Auto-avaliação. Considerações finais.</textarea>
+        </div>
+
+        <div class="states-grid">
+            <div class="state-row header">
+                <div></div>
+                <div>Estado da Aula</div>
+                <div>Utilizador</div>
+                <div>Data</div>
+            </div>
+            <div class="state-row">
+                <input type="checkbox" checked disabled>
+                <div class="state-name">Leccionada</div>
+                <div>Marco Olim</div>
+                <div>2025-01-13</div>
+            </div>
+            <div class="state-row">
+                <input type="checkbox" disabled>
+                <div class="state-name">Não Leccionada</div>
+                <div>--</div>
+                <div>--</div>
+            </div>
+        </div>
+
+        <div class="action-footer">
+            <button class="btn btn-success">Guardar Sumário e Estados</button>
+        </div>
+      </section>
+
+      <section class="card attendance-section" aria-label="Registo de Assiduidade">
+        <div class="attendance-tabs">
+            <div class="tab active">Registo de Assiduidade</div>
+            <div class="tab">Folha de Presenças</div>
+        </div>
+        
+        <div class="attendance-list">
+            <div class="student-row">
+                <div class="st-avatar">
+                    <img src="https://i.pravatar.cc/150?u=1" alt="Afonso">
+                </div>
+                <div class="st-info">
+                    <div class="st-name">Afonso Batista Castro</div>
+                    <div class="st-number">2071523</div>
+                </div>
+                <div class="st-status">
+                    <label class="check-circle">
+                        <input type="checkbox" checked>
+                        <span class="checkmark">✔</span>
+                    </label>
+                </div>
+            </div>
+            <div class="student-row">
+                <div class="st-avatar">
+                    <img src="https://i.pravatar.cc/150?u=2" alt="Daniel">
+                </div>
+                <div class="st-info">
+                    <div class="st-name">Daniel Alberto Medina</div>
+                    <div class="st-number">2108324</div>
+                </div>
+                <div class="st-status">
+                    <label class="check-circle">
+                        <input type="checkbox" checked>
+                        <span class="checkmark">✔</span>
+                    </label>
+                </div>
+            </div>
+             <div class="student-row">
+                <div class="st-avatar">
+                    <img src="https://i.pravatar.cc/150?u=3" alt="Erica">
+                </div>
+                <div class="st-info">
+                    <div class="st-name">Érica Melissa Mendes</div>
+                    <div class="st-number">2087023</div>
+                </div>
+                <div class="st-status">
+                    <label class="check-circle">
+                        <input type="checkbox" checked>
+                        <span class="checkmark">✔</span>
+                    </label>
+                </div>
+            </div>
+             <div class="student-row">
+                <div class="st-avatar">
+                    <img src="https://i.pravatar.cc/150?u=4" alt="Joao">
+                </div>
+                <div class="st-info">
+                    <div class="st-name">João Manuel Cunha</div>
+                    <div class="st-number">2074622</div>
+                </div>
+                <div class="st-status">
+                    <label class="check-circle">
+                        <input type="checkbox">
+                        <span class="checkmark">✔</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div class="attendance-footer">
+            <div class="input-group inline">
+                <input type="text" placeholder="5, 9, 20" class="input-flat" />
+                <button class="btn btn-sm btn-outline">Aplicar Faltas</button>
+            </div>
+            <button class="btn btn-primary floating-cta">Confirmar 23 Presenças</button>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="app-footer">
+      <div class="footer-inner">
+        <div class="footer-left">
+            <span>© 2026 Universidade da Madeira</span>
+            <span class="divider">•</span>
+            <span>SIDoc v3.2.3</span>
+        </div>
+        <div class="footer-right">
+             <span>Sistema de Informação</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
